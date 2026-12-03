@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
 	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
 	<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700" rel="stylesheet">
@@ -9,9 +9,10 @@
 	<meta charset="utf-8">
 	<meta name="keywords" content="agencia de marketing digital,agência de marketing,automação de marketing,criação de sites,páginas de venda,consultoria em marketing">
 	<meta name="author" content="MAPG">
-	<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
 </head>
 <body>
+    <aside style="padding:12px;text-align:center;background:#172033;color:#fff;font-family:sans-serif">Projeto de estudo: conteúdo comercial ilustrativo e formulários sem envio.</aside>
 	<header>
 		<div class="container">
 			<div class="menu-topo">
@@ -39,8 +40,8 @@
 				<h2>Você vendendo mais<br />com automação web.</h2>
 				<p>Nós criamos soluções de marketing para sua empresa vender mais, da melhor forma.</p>
 				<!--form active campaign aqui-->
-				<form>
-					<input type="email" required="" placeholder="Seu e-mail...">
+				<form onsubmit="return false;">
+					<input type="email" required="" aria-label="E-mail demonstrativo" placeholder="Seu e-mail...">
 					<input type="submit" name="acao" value="Quero saber mais!">
 				</form>
 			</div>
@@ -180,11 +181,11 @@
 	<section class="formulario">
 		<div class="container">
 			<h2>Um orçamento ou alguma dúvida?</h2>
-			<form>
-				<input type="text" name="nome" placeholder="Nome..." required>
-				<input type="text" name="email" placeholder="E-mail..." required>
-				<input type="text" name="telefone" placeholder="Telefone..." required>
-				<textarea name="mensagem" placeholder="Sua mensagem..."></textarea>
+			<form onsubmit="return false;">
+				<input type="text" name="nome" aria-label="Nome demonstrativo" placeholder="Nome..." required>
+				<input type="text" name="email" aria-label="E-mail demonstrativo" placeholder="E-mail..." required>
+				<input type="text" name="telefone" aria-label="Telefone demonstrativo" placeholder="Telefone..." required>
+				<textarea name="mensagem" aria-label="Mensagem demonstrativa" placeholder="Sua mensagem..."></textarea>
 				<input type="submit"  name="acao" value="Enviar!">
 			</form>
 		</div>
@@ -194,16 +195,16 @@
 		<div class="container">
 			<div class="box-footer">
 				<h2>Endereço</h2>
-				<p>Rua Sampaio da Costa, 28 - Centro, Salvador/SC, 12055-660, Brasil</p>
+				<p>Endereço não configurado nesta demonstração.</p>
 			</div>
 			<div class="box-footer">
 				<h2>Telefone</h2>
-				<p>(71)99909-8939</p>
+				<p>Contato não configurado nesta demonstração.</p>
 			</div>
 			<div class="box-footer">
 				<h2>Receba nossas news</h2>
-				<form>
-					<input placeholder="E-mail..." type="text" /><button type="submit"><i class="fa fa-paper-plane-o"></i></button>
+				<form onsubmit="return false;">
+					<input aria-label="E-mail demonstrativo" placeholder="E-mail..." type="text" /><button type="submit"><i class="fa fa-paper-plane-o"></i></button>
 				</form>
 			</div>
 			<div class="clear"></div>
