@@ -7,3 +7,6 @@
 *.jpg binary
 *.jpeg binary
 *.mp4 binary
+
+# The .php entry contains HTML markup without PHP processing.
+Mp_solucoes/index.php linguist-language=HTML
